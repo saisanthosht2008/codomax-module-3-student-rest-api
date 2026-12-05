@@ -1,0 +1,67 @@
+{
+  "info": {
+    "name": "Codomax Student Management REST API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/api/health"
+      }
+    },
+    {
+      "name": "Register Student",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"roll_number\": \"CS202699\",\n  \"full_name\": \"Karthik Raj\",\n  \"email\": \"karthik.raj@panimalar.edu\",\n  \"phone\": \"9876501234\",\n  \"department\": \"Computer Science\",\n  \"year\": \"3rd Year\"\n}"
+        },
+        "url": "http://localhost:5000/api/students"
+      }
+    },
+    {
+      "name": "Get All Students",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/api/students"
+      }
+    },
+    {
+      "name": "Search Students",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/api/students?search=Sai"
+      }
+    },
+    {
+      "name": "Get Student By ID",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/api/students/1"
+      }
+    },
+    {
+      "name": "Update Student",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"roll_number\": \"CS202601\",\n  \"full_name\": \"Sai Santhosh T\",\n  \"email\": \"saisanthosh@panimalar.edu\",\n  \"phone\": \"9876543210\",\n  \"department\": \"Computer Science\",\n  \"year\": \"4th Year\"\n}"
+        },
+        "url": "http://localhost:5000/api/students/1"
+      }
+    },
+    {
+      "name": "Delete Student",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:5000/api/students/1"
+      }
+    }
+  ]
+}
